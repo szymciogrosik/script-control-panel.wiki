@@ -24,4 +24,4 @@
 ####  Then choose option which you would like to use “Pin to taskbar” or “Pin to Start“:
 ![img.png](images/pinjartotaskbar/Step4b.png)
 
-# Done! Now your executable JAR is pinned to task bar / start :)
+# Done! Now your executable JAR is pinned to task bar / start. :)
