@@ -1,4 +1,3 @@
-# Guide how to pin executable JAR to the taskbar or Windows start for Windows 11
 ## Step 1 – Find executable JAR
 #### Find executable JAR on your computer, in my case:
 ![img.png](images/pinjartotaskbar/Step1.png)
