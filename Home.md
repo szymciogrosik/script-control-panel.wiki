@@ -5,4 +5,4 @@
 - Git installed (if you want to run bash scripts). You can find it [here](https://git-scm.com/downloads).
 
 ### The rest of usefully information you can find under bellow pages:
-- [Guide how to pin app to the taskbar or start in Windows 11](pages/Guide-how-to-pin-executable-JAR-to-the-taskbar-or-Windows-start-for-Windows-11.md)
+- [Guide how to pin app to the taskbar or start in Windows 11](Guide-how-to-pin-executable-JAR-to-the-taskbar-or-Windows-start-for-Windows-11.md)
