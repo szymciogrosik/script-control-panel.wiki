@@ -1,4 +1,4 @@
-## Welcome to the Script Control Panel wiki page!
+# Welcome to the Script Control Panel wiki page!
 
 ## Latest release
 Latest stable release is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
