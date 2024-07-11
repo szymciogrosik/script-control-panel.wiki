@@ -3,7 +3,7 @@
 ## Latest release
 Latest stable release is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
 
-## For usage of this application you will need installed
+## For usage of this application you need to install
 1. [x] Java 17 - you can download [Oracle](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) or [AdoptOpenJDK](https://adoptium.net/temurin/releases/?version=17),
 2. [x] Git - you can find it [here](https://git-scm.com/downloads).
 
