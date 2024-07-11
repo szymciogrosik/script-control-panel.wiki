@@ -9,12 +9,12 @@ Latest stable release is located [here](https://github.com/szymciogrosik/script-
 
 ## Application
 Application is located in the JAR file **script-control-panel.jar**.
-##### To run it just double-click JAR file or execute in command line command:
+##### To run it just double-click JAR file or execute command
 `
 java -jar script-control-panel.jar
 `
 ## Example configuration
-Example configuration is located in example_config.zip.
+Example configuration is located in **example_config.zip**.
 If you want to use it just unzip it in the same location as script-control-panel.jar and run JAR file.
 
 ## The rest of usefully information you can find under bellow pages:
