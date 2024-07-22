@@ -9,7 +9,7 @@ Latest stable release is located [here](https://github.com/szymciogrosik/script-
 
 ## First usage
 To verify if you have all required software installed and download and run automatically the latest released JAR file,
-you can simply run bash script:
+you can simply run bash script (from command line or by double click):
 `
 ./verify-and-download.sh
 `
