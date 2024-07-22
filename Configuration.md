@@ -3,6 +3,8 @@ This page describes how configuration works for Script Control Panel application
 
 If you are looking for latest stable release is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
 
+For first run of application you don't need any configuration, but if you want to configure your app for your purposes you have to provide some configuration files. All of them are described in this page.
+
 In the latest release you can find also example configuration, which you can use (example-config.zip).
 
 # Configuration files
