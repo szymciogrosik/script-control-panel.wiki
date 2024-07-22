@@ -13,9 +13,18 @@ Application is located in the JAR file **script-control-panel.jar**.
 `
 java -jar script-control-panel.jar
 `
+## First usage
+To verify if you have all required software installed and download and run automatically the latest released JAR file,
+you can simply run bash script:
+`
+./verify-and-download.sh
+`
+
 ## Example configuration
 Example configuration is located in **example-config.zip**.
 If you want to use it just unzip it in the same location as script-control-panel.jar and run JAR file.
+
+To read more about rules for creating your own configuration files, please visit sub-pages.
 
 ## The rest of usefully information you can find under bellow pages:
 - [Guide how to pin app to the taskbar or start in Windows 11](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-pin-executable-JAR-to-the-taskbar-or-Windows-start-for-Windows-11)
