@@ -7,17 +7,18 @@ Latest stable release is located [here](https://github.com/szymciogrosik/script-
 1. [x] Java 17 - you can download [Oracle](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) or [AdoptOpenJDK](https://adoptium.net/temurin/releases/?version=17),
 2. [x] Git - you can find it [here](https://git-scm.com/downloads).
 
-## Application
-Application is located in the JAR file **script-control-panel.jar**.
-##### To run it just double-click JAR file or execute command
-`
-java -jar script-control-panel.jar
-`
 ## First usage
 To verify if you have all required software installed and download and run automatically the latest released JAR file,
 you can simply run bash script:
 `
 ./verify-and-download.sh
+`
+
+## Application
+Application is located in the JAR file **script-control-panel.jar**.
+##### To run it just double-click JAR file or execute command
+`
+java -jar script-control-panel.jar
 `
 
 ## Example configuration
