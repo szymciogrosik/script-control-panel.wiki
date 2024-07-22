@@ -43,7 +43,7 @@ All allowed settings:
 | **ALLOW_PRE_RELEASES** | false                             | true                    | Allow for downloading pre-releases (can be unstable)                                                                                                                  |
 | **MAX_WINDOW_HEIGHT**  |                                   | true                    | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
 | **IMAGE_NAME**         |                                   | true                    | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
-| **<YOUR_SCRIPT_PATH>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration.                                                                 |
+| **<YOUR_SCRIPT_PATH>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration                                                                  |
 
 ## Configuration file *files_to_load_settings.json
 This file ('<FILE_TYPE>_files_to_load_settings.json') contains
