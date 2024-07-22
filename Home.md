@@ -13,6 +13,11 @@ you can simply run bash script:
 `
 ./verify-and-download.sh
 `
+which is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
+
+Please run this script in the place where you would like to keep this application.
+
+When application will be successfully installed, next time you can open it in the standard way described bellow.
 
 ## Application
 Application is located in the JAR file **script-control-panel.jar**.
