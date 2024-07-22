@@ -1,0 +1,54 @@
+# Overview
+This page describes how configuration works for Script Control Panel application.
+
+If you are looking for latest stable release is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
+
+In the latest release you can find also example configuration, which you can use (example-config.zip).
+
+# Configuration files
+This chapter contains information about configuration files.
+
+## File types
+We have two prefixes (FILE_TYPE) of configuration files. Each configuration file needs to start from one of those prefixes:
+- default* - configuration prepared f.e. by your project, can be shared between all team members through f.e. GIT,
+- my_own* - your own configuration. Override default commands, and visibility settings. Should be excluded from GIT. Contains only elements which are different from 'default*' config.
+
+## Way of loading them
+Firstly application loading 'default*' configuration files. Then loading 'my_own*', if there are any changes then adjusting default configuration.
+
+## Configuration file *settings.json
+This file ('<FILE_TYPE>_settings.json') contains settings for application.
+
+File have a structure:
+
+```json
+{
+    "settings": [
+        {
+            "key": "KEY", <STRING | setting key>
+            "value": "VALUE", <STRING | setting value>
+            "description": "Description to present", <STRING | description of setting>,
+            "editable": false <BOOLEAN | default true | allow for editing or not>
+        }
+    ]
+}
+```
+
+All allowed settings:
+
+| **Key**                | **Default value**                 | **Editable as default** | **Description**                                                                                                                                                       |
+|------------------------|-----------------------------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **APP_NAME**           | Script control panel              | true                    | Name displayed in the application                                                                                                                                     |
+| **BASH_PATH**          | C:/Program Files/Git/git-bash.exe | true                    | Installed GIT bash location                                                                                                                                           |
+| **ALLOW_PRE_RELEASES** | false                             | true                    | Allow for downloading pre-releases (can be unstable)                                                                                                                  |
+| **MAX_WINDOW_HEIGHT**  |                                   | true                    | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
+| **IMAGE_NAME**         |                                   | true                    | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
+| **<YOUR_SCRIPT_PATH>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration.                                                                 |
+
+## Configuration file *files_to_load_settings.json
+This file ('<FILE_TYPE>_files_to_load_settings.json') contains
+
+## Generic configuration file *<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json
+This file ('<FILE_TYPE>_<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json') contains
+
+# Configuration files allowed content

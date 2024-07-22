@@ -32,7 +32,9 @@ java -jar script-control-panel.jar
 Example configuration is located in **example-config.zip**.
 If you want to use it just unzip it in the same location as script-control-panel.jar and run JAR file.
 
-To read more about rules for creating your own configuration files, please visit sub-pages.
+To read more about rules for creating your own configuration files, please visit [sub-page](https://github.com/szymciogrosik/script-control-panel/wiki/Configuration).
 
-## The rest of usefully information you can find under bellow pages
-- [Guide how to pin app to the taskbar or start in Windows 11](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-pin-executable-JAR-to-the-taskbar-or-Windows-start-for-Windows-11)
+## Table of content
+<!-- TOC -->
+  * [Configuration](https://github.com/szymciogrosik/script-control-panel/wiki/Configuration)
+  * [Guide how to pin app to the taskbar or start in Windows 11](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-pin-executable-JAR-to-the-taskbar-or-Windows-start-for-Windows-11)
