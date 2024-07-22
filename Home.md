@@ -14,7 +14,7 @@ Application is located in the JAR file **script-control-panel.jar**.
 java -jar script-control-panel.jar
 `
 ## Example configuration
-Example configuration is located in **example_config.zip**.
+Example configuration is located in **example-config.zip**.
 If you want to use it just unzip it in the same location as script-control-panel.jar and run JAR file.
 
 ## The rest of usefully information you can find under bellow pages:
