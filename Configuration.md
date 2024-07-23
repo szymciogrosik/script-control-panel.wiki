@@ -38,19 +38,59 @@ File have a structure:
 
 All allowed settings:
 
-| **Key**                | **Default value**                 | **Editable as default** | **Description**                                                                                                                                                       |
-|------------------------|-----------------------------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **APP_NAME**           | Script control panel              | true                    | Name displayed in the application                                                                                                                                     |
-| **BASH_PATH**          | C:/Program Files/Git/git-bash.exe | true                    | Installed GIT bash location                                                                                                                                           |
-| **ALLOW_PRE_RELEASES** | false                             | true                    | Allow for downloading pre-releases (can be unstable)                                                                                                                  |
-| **MAX_WINDOW_HEIGHT**  |                                   | true                    | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
-| **IMAGE_NAME**         |                                   | true                    | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
-| **<YOUR_SCRIPT_PATH>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration                                                                  |
+| **Key**                    | **Default value**                 | **Editable as default** | **Description**                                                                                                                                                       |
+|----------------------------|-----------------------------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **APP_NAME**               | Script control panel              | true                    | Name displayed in the application                                                                                                                                     |
+| **BASH_PATH**              | C:/Program Files/Git/git-bash.exe | true                    | Installed GIT bash location                                                                                                                                           |
+| **ALLOW_PRE_RELEASES**     | false                             | true                    | Allow for downloading pre-releases (can be unstable)                                                                                                                  |
+| **MAX_WINDOW_HEIGHT**      |                                   | true                    | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
+| **IMAGE_NAME**             |                                   | true                    | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
+| **<YOUR_SCRIPT_PATH_VAR>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration                                                                  |
 
 ## Configuration file *files_to_load_settings.json
-This file ('<FILE_TYPE>_files_to_load_settings.json') contains
+This file ('<FILE_TYPE>_files_to_load_settings.json') contains list of all configuration files to load by application.
+
+File have a structure:
+
+```json
+{
+    "settings": [
+        {
+          "key": "<YOUR_OWN_NAME_FROM_SETTINGS_FILE>" <STRING | file to load name without FILE_TYPE prefix and .json suffix>
+        }
+    ]
+}
+```
 
 ## Generic configuration file *<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json
-This file ('<FILE_TYPE>_<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json') contains
+This file ('<FILE_TYPE>_<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json') should contain one section and at least one sub-section and commands (buttons visible on UI side).
 
-# Configuration files allowed content
+File have a structure:
+
+```json
+[
+  {
+    "sectionName": "Example section name", <STRING | your section name>
+    "subSections": [
+      {
+        "subSectionName": "Example sub-section name", <STRING | your sub-section name>
+        "commands": [
+          {
+            "buttonName": "Example button name",
+            "scriptLocationParamName": "YOUR_SCRIPT_PATH_VAR", <STRING | one of the variables with script path located in *settings.json file>
+            "command": "./example_bash.sh", <STRING | your script command>
+            "elementType": "BASH", <STRING | your element type>
+            "autoCloseConsole": false, <BOOLEAN | true if console should be automatically closed after script execution>
+            "popupInputDisplayed": false, <BOOLEAN | true if popup to provide parameters should be displayed>
+            "popupInputMessage": "", <STRING | if popupInputDisplayed is true then this is a message for this popup>
+            "description": "Example bash script" <STRING | description of the button, displayed in the tooltip>
+          }
+        ]
+      }
+    ]
+  }
+]
+```
+
+### Supported commands with example usage
+
