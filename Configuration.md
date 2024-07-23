@@ -92,5 +92,18 @@ File have a structure:
 ]
 ```
 
-### Supported commands with example usage
+### Supported commands (button types) with example usage
+
+| Element type variable<br/>(elementType) | Example command to run<br/>(command) | Variable with script location<br/>(scriptLocationParamName) | Popup with parameters<br/>(popupInputDisplayed) |
+|-----------------------------------------|--------------------------------------|-------------------------------------------------------------|-------------------------------------------------|
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+|                                         |                                      |                                                             |                                                 |
+
 
