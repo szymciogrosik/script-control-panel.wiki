@@ -94,16 +94,13 @@ File have a structure:
 
 ### Supported commands (button types) with example usage
 
-| Element type variable<br/>(elementType) | Example command to run<br/>(command) | Variable with script location<br/>(scriptLocationParamName) | Popup with parameters<br/>(popupInputDisplayed) |
-|-----------------------------------------|--------------------------------------|-------------------------------------------------------------|-------------------------------------------------|
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
-|                                         |                                      |                                                             |                                                 |
+In the configuration are only allowed following element types:
 
+| Element type variable<br/>(elementType) | Example command to run<br/>(command)      | Auto close<br/>(autoCloseConsole) | Variable with script location<br/>(scriptLocationParamName) | Popup with parameters<br/>(popupInputDisplayed) |
+|-----------------------------------------|-------------------------------------------|-----------------------------------|-------------------------------------------------------------|-------------------------------------------------|
+| LINK                                    | www.google.com                            | Not supported                     | Not supported                                               | Not supported                                   |
+| BASH                                    | ./example_bash.sh                         | Supported                         | Supported                                                   | Supported                                       |
+| POWERSHELL                              | .\\example_bat.bat<br/>.\example_pwsh.ps1 | Supported                         | Supported                                                   | Supported                                       |
+
+In example configuration zip file present in the latest release you can see how exactly looks like example fully implemented configuration.
 
