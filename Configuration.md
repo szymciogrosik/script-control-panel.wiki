@@ -78,7 +78,7 @@ File have a structure:
           {
             "buttonName": "Example button name",
             "scriptLocationParamName": "YOUR_SCRIPT_PATH_VAR", <STRING | one of the variables with script path located in *settings.json file>
-            "command": "./example_bash.sh", <STRING | your script command>
+            "command": "example_bash.sh", <STRING | your script command>
             "elementType": "BASH", <STRING | your element type>
             "autoCloseConsole": false, <BOOLEAN | true if console should be automatically closed after script execution>
             "popupInputDisplayed": false, <BOOLEAN | true if popup to provide parameters should be displayed>
