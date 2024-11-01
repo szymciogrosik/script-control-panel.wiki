@@ -11,7 +11,7 @@ Latest stable release is located [here](https://github.com/szymciogrosik/script-
 To verify if you have all required software installed and download and run automatically the latest released JAR file,
 you can simply run bash script (from command line or by double click):
 `
-./verify-and-download.sh
+./verify-download-run.sh
 `
 which is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
 
