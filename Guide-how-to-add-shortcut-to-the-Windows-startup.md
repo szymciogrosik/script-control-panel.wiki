@@ -19,7 +19,7 @@ You should see folder like this:
 
 ![img.png](images/addshortcuttothestartup/Step2.png)
 
-## Step 1 – Move your shortcut
+## Step 3 – Move your shortcut
 Move your shortcut to this directory:
 
 ![img.png](images/addshortcuttothestartup/Step3.png)
