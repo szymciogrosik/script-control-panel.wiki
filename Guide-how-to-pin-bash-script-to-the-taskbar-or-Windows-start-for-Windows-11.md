@@ -28,6 +28,7 @@ To the target input add:
 cmd.exe /C "path-to-your-batch\verify-download-run.sh"
 ```
 Your input should look like in this way:
+
 ![img.png](images/pinbashtotaskbar/Step3c.png)
 
 Press the “OK” button.
