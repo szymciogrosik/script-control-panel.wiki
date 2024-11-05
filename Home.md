@@ -39,3 +39,4 @@ To read more about rules for creating your own configuration files, please visit
   * [Configuration](https://github.com/szymciogrosik/script-control-panel/wiki/Configuration)
   * [Guide how to bash script to the taskbar or start in Windows 11](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-pin-bash-script-to-the-taskbar-or-Windows-start-for-Windows-11)
   * [Guide how to pin app to the taskbar or start in Windows 11](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-pin-executable-JAR-to-the-taskbar-or-Windows-start-for-Windows-11)
+  * [Guide how to add shortcut to the Windows startup](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-add-shortcut-to-the-Windows-startup)
