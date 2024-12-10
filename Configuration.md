@@ -44,6 +44,7 @@ All allowed settings:
 | **JAVA_PATH**              |                                   | true                    | Custom path to Java 17+ bin directory                                                                                                                                 |
 | **BASH_PATH**              | C:/Program Files/Git/git-bash.exe | true                    | Installed GIT bash location                                                                                                                                           |
 | **ALLOW_PRE_RELEASES**     | false                             | true                    | Allow for downloading pre-releases (can be unstable)                                                                                                                  |
+| **ALLOW_FOR_UPGRADES**     | true                              | true                    | Allow for manual upgrades by user                                                                                                                                     |
 | **MAX_WINDOW_HEIGHT**      |                                   | true                    | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
 | **IMAGE_NAME**             |                                   | true                    | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
 | **<YOUR_SCRIPT_PATH_VAR>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration                                                                  |
@@ -65,6 +66,7 @@ File have a structure:
 
 ## Generic configuration file *<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json
 This file ('<FILE_TYPE>_<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json') should contain one section and at least one sub-section and commands (buttons visible on UI side).
+Each button can have multiple commands assigned, and those commands will be invoked at the same time.
 
 File have a structure:
 
@@ -79,7 +81,7 @@ File have a structure:
           {
             "buttonName": "Example button name",
             "scriptLocationParamName": "YOUR_SCRIPT_PATH_VAR", <STRING | one of the variables with script path located in *settings.json file>
-            "command": "example_bash.sh", <STRING | your script command>
+            "commands": ["example_bash.sh"], <STRING | your script command>
             "elementType": "BASH", <STRING | your element type>
             "autoCloseConsole": false, <BOOLEAN | true if console should be automatically closed after script execution>
             "popupInputDisplayed": false, <BOOLEAN | true if popup to provide parameters should be displayed>
