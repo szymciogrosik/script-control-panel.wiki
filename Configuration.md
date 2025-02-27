@@ -86,7 +86,8 @@ File have a structure:
             "autoCloseConsole": false, <BOOLEAN | true if console should be automatically closed after script execution>
             "popupInputDisplayed": false, <BOOLEAN | true if popup to provide parameters should be displayed>
             "popupInputMessage": "", <STRING | if popupInputDisplayed is true then this is a message for this popup>
-            "description": "Example bash script" <STRING | description of the button, displayed in the tooltip>
+            "description": "Example bash script", <STRING | description of the button, displayed in the tooltip>
+            "visibleAsDefault": true <BOOLEAN | false is your button should be hidden as default | as default set as true>
           }
         ]
       }
