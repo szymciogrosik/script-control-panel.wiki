@@ -47,6 +47,7 @@ All allowed settings:
 | **ALLOW_FOR_UPGRADES**     | true                              | true                    | Allow for manual upgrades by user                                                                                                                                     |
 | **MAX_WINDOW_HEIGHT**      |                                   | true                    | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
 | **IMAGE_NAME**             |                                   | true                    | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
+| **PYTHON_PREFIX**          | py                                | true                    | Python script invocation prefix                                                                                                                                       |
 | **<YOUR_SCRIPT_PATH_VAR>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration                                                                  |
 
 ## Configuration file *files_to_load_settings.json
@@ -100,11 +101,12 @@ File have a structure:
 
 In the configuration are only allowed following element types:
 
-| Element type variable<br/>(elementType) | Example command to run<br/>(command)   | Auto close<br/>(autoCloseConsole) | Variable with script location<br/>(scriptLocationParamName) | Popup with parameters<br/>(popupInputDisplayed) |
-|-----------------------------------------|----------------------------------------|-----------------------------------|-------------------------------------------------------------|-------------------------------------------------|
-| LINK                                    | www.google.com                         | Not supported                     | Not supported                                               | Not supported                                   |
-| BASH                                    | example_bash.sh                        | Supported                         | Supported                                                   | Supported                                       |
-| POWERSHELL                              | example_bat.bat<br/>example_pwsh.ps1   | Supported                         | Supported                                                   | Supported                                       |
+| Element type variable<br/>(elementType) | Example command to run<br/>(command) | Auto close<br/>(autoCloseConsole) | Variable with script location<br/>(scriptLocationParamName) | Popup with parameters<br/>(popupInputDisplayed) |
+|-----------------------------------------|--------------------------------------|-----------------------------------|-------------------------------------------------------------|-------------------------------------------------|
+| LINK                                    | www.google.com                       | Not supported                     | Not supported                                               | Not supported                                   |
+| BASH                                    | example_bash.sh                      | Supported                         | Supported                                                   | Supported                                       |
+| POWERSHELL                              | example_bat.bat<br/>example_pwsh.ps1 | Supported                         | Supported                                                   | Supported                                       |
+| PYTHON                                  | example_python.py                    | Supported                         | Supported                                                   | Supported                                       |
 
 In example configuration zip file present in the latest release you can see how exactly looks like example fully implemented configuration.
 
