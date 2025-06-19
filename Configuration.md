@@ -107,8 +107,8 @@ In the configuration are only allowed following element types:
 | BASH                                    | example_bash.sh                      | Supported                         | Supported                                                   | Supported                                       |
 | POWERSHELL                              | example_bat.bat<br/>example_pwsh.ps1 | Supported                         | Supported                                                   | Supported                                       |
 | PYTHON                                  | example_python.py                    | Supported                         | Supported                                                   | Supported                                       |
-| CUSTOM_COMMAND_BASH                     | echo "Print this text"               | Supported                         | Supported                                                   | Supported                                       |
-| CUSTOM_COMMAND_POWERSHELL               | echo "Print this text"               | Supported                         | Supported                                                   | Supported                                       |
+| CUSTOM_COMMAND_BASH                     | echo \\\"Print this text\\\"         | Supported                         | Supported                                                   | Supported                                       |
+| CUSTOM_COMMAND_POWERSHELL               | echo \\\"Print this text\\\"         | Supported                         | Supported                                                   | Supported                                       |
 
 In example configuration zip file present in the latest release you can see how exactly looks like example fully implemented configuration.
 
