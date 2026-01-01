@@ -4,33 +4,27 @@ Welcome to the Script Control Panel wiki page!
 Latest stable release is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
 
 ## For usage of this application you need to install
-1. [x] Java 17 - you can download [Oracle](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) or [AdoptOpenJDK](https://adoptium.net/temurin/releases/?version=17),
-2. [x] Git - you can find it [here](https://git-scm.com/downloads).
+1. [x] Git - you can find it [here](https://git-scm.com/downloads).
 
-## First use
-To verify if you have all required software installed and download and run automatically the latest released JAR file,
-you can simply run bash script (from command line or by double click):
-`
-./verify-download-run.sh
-`
-which is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
+## Install application
+Application is portable (including the required Java), and can be downloaded in one of the following ways (source files for both ways are located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest))
 
-Please run this script in the place where you would like to keep this application.
+1. Download and execute script:
+    ```bash
+       ./install.sh
+    ```
 
-When application will be successfully installed, next time you can open it in the standard way described bellow.
+2. Download and unzip the ScriptControlPanel-Win.zip artifact.
 
-## Application
-Application is located in the JAR file **script-control-panel.jar**.
-
-To run it just double-click JAR file or execute command
-
-`
-java -jar script-control-panel.jar
-`
+## Run application
+Just double-click on file:
+    ```text
+       ./ScriptControlPanel.exe
+    ```
 
 ## Example configuration
 Example configuration is located in **example-config.zip**.
-If you want to use it just unzip it in the same location as script-control-panel.jar and run JAR file.
+If you want to use it just unzip it in the same location as ScriptControlPanel.exe and run app.
 
 To read more about rules for creating your own configuration files, please visit [sub-page](https://github.com/szymciogrosik/script-control-panel/wiki/Configuration).
 
