@@ -3,6 +3,9 @@ Welcome to the Script Control Panel wiki page!
 ## Latest release
 Latest stable release is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
 
+## Limitations
+Currently, the Script Control Panel App is targeted only for Windows OS.
+
 ## For usage of this application you need to install
 1. [x] Git - you can find it [here](https://git-scm.com/downloads).
 
