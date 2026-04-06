@@ -3,12 +3,12 @@ This page describes how configuration works for Script Control Panel application
 
 If you are looking for latest stable release is located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest).
 
-For first run of application you don't need any configuration, but if you want to configure your app for your purposes you have to provide some configuration files. All of them are described in this page.
+For first run of application you don't need any configuration. You can simply edit the configuration in the UI.
 
-In the latest release you can find also example configuration, which you can use (example-config.zip).
+But if you would like to build your own custom JSON this page describes how to do that (same JSON is generated as well by UI).
 
-# Configuration files
-This chapter contains information about configuration files.
+In the latest release you can find also example configuration, which you can use (example-config.zip) by simple uznip in the same location as exe file.
+This example configuration contain all possible types of layouts and buttons.
 
 ## File types
 We have two prefixes (FILE_TYPE) of configuration files. Each configuration file needs to start from one of those prefixes:
@@ -16,7 +16,7 @@ We have two prefixes (FILE_TYPE) of configuration files. Each configuration file
 - my_own* - your own configuration. Override default commands, and visibility settings. Should be excluded from GIT. Contains only elements which are different from 'default*' config.
 
 ## Way of loading them
-Firstly application loading 'default*' configuration files. Then loading 'my_own*', if there are any changes then adjusting default configuration.
+Firstly application loading 'default*' configuration files. Then loading 'my_own*', if there are any changes then overriding in memory a default configuration.
 
 ## Configuration file *settings.json
 This file ('<FILE_TYPE>_settings.json') contains settings for application.
@@ -29,7 +29,6 @@ File have a structure:
         {
             "key": "KEY", <STRING | setting key>
             "value": "VALUE", <STRING | setting value>
-            "description": "Description to present", <STRING | description of setting>,
             "editable": false <BOOLEAN | default true | allow for editing or not>
         }
     ]
@@ -38,79 +37,78 @@ File have a structure:
 
 All allowed settings:
 
-| **Key**                    | **Default value**                 | **Editable as default** | **Description**                                                                                                                                                       |
-|----------------------------|-----------------------------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **APP_NAME**               | Script control panel              | true                    | Name displayed in the application                                                                                                                                     |
-| **CONFIG_DIR**             | config                            | false                   | Custom path to configuration directory                                                                                                                                |
-| **TMP_DIRECTORY**          | tmp                               | false                   | Custom path to temporary directory, used for downloading updates                                                                                                      |
-| **BASH_PATH**              | C:/Program Files/Git/git-bash.exe | true                    | Installed GIT bash location                                                                                                                                           |
-| **ALLOW_PRE_RELEASES**     | false                             | true                    | Allow for downloading pre-releases (can be unstable)                                                                                                                  |
-| **ALLOW_FOR_UPGRADES**     | true                              | true                    | Allow for manual upgrades by user                                                                                                                                     |
-| **MAX_WINDOW_HEIGHT**      |                                   | true                    | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
-| **IMAGE_NAME**             |                                   | true                    | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
-| **PYTHON_PREFIX**          | py                                | true                    | Python script invocation prefix                                                                                                                                       |
-| **APP_STYLE**              | CLASSIC                           | true                    | App style                                                                                                                                                             |
-| **<YOUR_SCRIPT_PATH_VAR>** |                                   | true                    | Variable which contains path to your script. This variable will be used during buttons configuration                                                                  |
+| **Key**                    | **Default value**                 | **Description**                                                                                                                                                       |
+|----------------------------|-----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **APP_NAME**               | Script control panel              | Name displayed in the application                                                                                                                                     |
+| **APP_STYLE**              | CLASSIC                           | Application style                                                                                                                                                             |
+| **IMAGE_NAME**             |                                   | Image which displays in application. After first open application image will be automatically selected for you!<br/>After change application restart will be required |
+| **MAX_WINDOW_HEIGHT**      |                                   | Max window height (if empty, height will be adjusted to your screen)                                                                                                  |
+| **PYTHON_PREFIX**          | py                                | Python script invocation prefix                                                                                                                                       |
+| **BASH_PATH**              | C:/Program Files/Git/git-bash.exe | Installed GIT bash location                                                                                                                                           |
+| **CONFIG_DIR**             | config                            | Custom path to configuration directory                                                                                                                                |
+| **ALLOW_FOR_UPGRADES**     | true                              | Allow for upgrades                                                                                                                                  |
+| **ALLOW_PRE_RELEASES**     | false                             | Allow for downloading pre-releases (can be unstable)                                                                                                                  |
 
-## Configuration file *files_to_load_settings.json
-This file ('<FILE_TYPE>_files_to_load_settings.json') contains list of all configuration files to load by application.
+## Configuration file *_layout_and_buttons.json
+This file ('<FILE_TYPE>_layout_and_buttons.json') contains a layout configuration.
+
+It means:
+- variables with scripts location
+- sections
+- sub-sections
+- buttons
+
+Order of the displayed elements are the same as an order elements present in this file.
 
 File have a structure:
 
 ```json
 {
-    "settings": [
-        {
-          "key": "<YOUR_OWN_NAME_FROM_SETTINGS_FILE>" <STRING | file to load name without FILE_TYPE prefix and .json suffix>
-        }
-    ]
+    "directories" : [ {
+        "name" : "YOUR_SCRIPT_PATH_VAR", <STRING | path variable name>
+        "path" : "config/scripts", <STRING | path, can be relative or absolute>
+        "description" : "Location of example scripts"  <STRING | variable description>
+    } ],
+    "layout" : [ {
+        "sectionName" : "Example section name", <STRING | your section name>
+        "subSections" : [ {
+            "subSectionName" : "Example subsection name", <STRING | your sub-section name>
+            "commands" : [ {
+                "buttonName" : "Example script", <STRING | your button name>
+                "scriptLocationParamName" : "YOUR_SCRIPT_PATH_VAR", <STRING | command path variable>
+                "commands" : [ "example_script.sh" ], <STRING | your command name>
+                "elementType" : "BASH", <STRING | your command type>
+                "autoCloseConsole" : false, <BOOLEAN | as default false | true if console should be automatically closed after command execution>
+                "singleInputPopup" : { <OBJECT | optional | if popup should not be displayed then null>
+                    "message" : "Provide a text to display", <STRING | message visible in the popup>
+                    "defaultValue" : "default_value" <STRING | default value in the popup>
+                },
+                "description" : "This is example tooltip description for example button", <STRING | description of the button, displayed in the tooltip>
+                "visibleAsDefault" : true <BOOLEAN | optional | as default true | false means that button should be hidden as default (can be make visible in settings window)>
+            } ]
+        } ]
+    } ]
 }
-```
-
-## Generic configuration file *<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json
-This file ('<FILE_TYPE>_<YOUR_OWN_NAME_FROM_SETTINGS_FILE>.json') should contain one section and at least one sub-section and commands (buttons visible on UI side).
-Each button can have multiple commands assigned, and those commands will be invoked at the same time.
-
-File have a structure:
-
-```json
-[
-  {
-    "sectionName": "Example section name", <STRING | your section name>
-    "subSections": [
-      {
-        "subSectionName": "Example sub-section name", <STRING | your sub-section name>
-        "commands": [
-          {
-            "buttonName": "Example button name",
-            "scriptLocationParamName": "YOUR_SCRIPT_PATH_VAR", <STRING | one of the variables with script path located in *settings.json file>
-            "commands": ["example_bash.sh"], <STRING | your script command>
-            "elementType": "BASH", <STRING | your element type>
-            "autoCloseConsole": false, <BOOLEAN | true if console should be automatically closed after script execution>
-            "popupInputDisplayed": false, <BOOLEAN | true if popup to provide parameters should be displayed>
-            "popupInputMessage": "", <STRING | if popupInputDisplayed is true then this is a message for this popup>
-            "description": "Example bash script", <STRING | description of the button, displayed in the tooltip>
-            "visibleAsDefault": true <BOOLEAN | optional | as default true | false means that button should be hidden as default (can be make visible in settings window)>
-          }
-        ]
-      }
-    ]
-  }
-]
 ```
 
 ### Supported commands (button types) with example usage
 
 In the configuration are only allowed following element types:
 
-| Element type variable<br/>(elementType) | Example command to run<br/>(command) | Auto close<br/>(autoCloseConsole) | Variable with script location<br/>(scriptLocationParamName) | Popup with parameters<br/>(popupInputDisplayed) |
-|-----------------------------------------|--------------------------------------|-----------------------------------|-------------------------------------------------------------|-------------------------------------------------|
-| LINK                                    | www.google.com                       | Not supported                     | Not supported                                               | Not supported                                   |
-| BASH                                    | example_bash.sh                      | Supported                         | Supported                                                   | Supported                                       |
-| POWERSHELL                              | example_bat.bat<br/>example_pwsh.ps1 | Supported                         | Supported                                                   | Supported                                       |
-| PYTHON                                  | example_python.py                    | Supported                         | Supported                                                   | Supported                                       |
-| CUSTOM_COMMAND_BASH                     | echo \\\"Print this text\\\"         | Supported                         | Supported                                                   | Supported                                       |
-| CUSTOM_COMMAND_POWERSHELL               | echo \\\"Print this text\\\"         | Supported                         | Supported                                                   | Supported                                       |
+| Element type variable<br/>(elementType) | Example command to run<br/>(command) |
+|-----------------------------------------|--------------------------------------|
+| LINK                                    | www.google.com                       |
+| BASH                                    | example_bash.sh                      |
+| POWERSHELL                              | example_bat.bat<br/>example_pwsh.ps1 |
+| PYTHON                                  | example_python.py                    |
+| CUSTOM_COMMAND_BASH                     | echo \\\"Print this text\\\"         |
+| CUSTOM_COMMAND_POWERSHELL               | echo \\\"Print this text\\\"         |
 
 In example configuration zip file present in the latest release you can see how exactly looks like example fully implemented configuration.
 
+### Limitations
+
+Those configuration fields are not supported by LINK elements:
+- autoCloseConsole
+- scriptLocationParamName
+- singleInputPopup
