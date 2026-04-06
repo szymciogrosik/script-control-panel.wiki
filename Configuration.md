@@ -5,13 +5,13 @@ If you are looking for latest stable release is located [here](https://github.co
 
 For first run of application you don't need any configuration. You can simply edit the configuration in the UI.
 
-But if you would like to build your own custom JSON this page describes how to do that (same JSON is generated as well by UI).
+But if you would like to build your own custom JSON, this page describes how to do that (the same JSON is generated as well by UI).
 
 In the latest release you can find also example configuration, which you can use (example-config.zip) by simple uznip in the same location as exe file.
 This example configuration contain all possible types of layouts and buttons.
 
 ## File types
-We have two prefixes (FILE_TYPE) of configuration files. Each configuration file needs to start from one of those prefixes:
+There are two prefixes (FILE_TYPE) of configuration files. Each configuration file needs to start from one of those prefixes:
 - default* - configuration prepared f.e. by your project, can be shared between all team members through f.e. GIT,
 - my_own* - your own configuration. Override default commands, and visibility settings. Should be excluded from GIT. Contains only elements which are different from 'default*' config.
 
