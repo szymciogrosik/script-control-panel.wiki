@@ -6,9 +6,6 @@ Latest stable release is located [here](https://github.com/szymciogrosik/script-
 ## Limitations
 Currently, the Script Control Panel App is targeted only for Windows OS.
 
-## For usage of this application you need to install
-1. [x] Git - you can find it [here](https://git-scm.com/downloads).
-
 ## Install application
 Application is portable (including the required Java), and can be downloaded in one of the following ways (source files for both ways are located [here](https://github.com/szymciogrosik/script-control-panel/releases/latest))
 
@@ -27,13 +24,12 @@ Just double-click on file:
 
 ## Example configuration
 Example configuration is located in **example-config.zip**.
-If you want to use it just unzip it in the same location as ScriptControlPanel.exe and run app.
+If you want to use it just unzip it in the same location as ScriptControlPanel.exe and restart app.
 
-To read more about rules for creating your own configuration files, please visit [sub-page](https://github.com/szymciogrosik/script-control-panel/wiki/Configuration).
+Configuration can be edited in the application UI under 'Settings' menu, but if you want to create configuration my modifying the configuration JSON fine, just visit the [sub-page](https://github.com/szymciogrosik/script-control-panel/wiki/Configuration).
 
 ## Table of content
 <!-- TOC -->
   * [Configuration](https://github.com/szymciogrosik/script-control-panel/wiki/Configuration)
-  * [Guide how to bash script to the taskbar or start in Windows 11](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-pin-bash-script-to-the-taskbar-or-Windows-start-for-Windows-11)
   * [Guide how to pin app to the taskbar or start in Windows 11](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-pin-executable-JAR-to-the-taskbar-or-Windows-start-for-Windows-11)
   * [Guide how to add shortcut to the Windows startup](https://github.com/szymciogrosik/script-control-panel/wiki/Guide-how-to-add-shortcut-to-the-Windows-startup)
