@@ -18,7 +18,7 @@ Application is portable (including the required Java), and can be downloaded in 
 
 ## Run application
 Just double-click on file:
-    ```text
+    ```
        ./ScriptControlPanel.exe
     ```
 
