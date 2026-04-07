@@ -1,7 +1,9 @@
-## Step 1 – Find shortcut
-Find shortcut on your computer, in my case shortcut to bash script:
+## Step 1 – Create a shortcut
+Create a shortcut on your computer:
 
 ![img.png](images/addshortcuttothestartup/Step1.png)
+
+Consider to remove the " - Shortcut" suffix, to just keep the original name, i.e.: "ScriptControlPanel.exe"
 
 ## Step 2 – Open Windows startup location
 On your Keyboard press
