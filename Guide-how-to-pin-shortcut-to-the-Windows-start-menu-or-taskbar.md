@@ -1,42 +1,29 @@
-## Step 1 – Find executable JAR
-Find executable JAR on your computer, in my case:
+## Step 1 – Create a shortcut
+Create a shortcut on your computer, press the "ScriptControlPanel.exe" with right button, and press "Show more options":
 
-![img.png](images/pinjartotaskbar/Step1.png)
+![img.png](images/pinjartotaskbar/Step1a.png)
 
-## Step 2 – Create a shortcut
-Press the right button of the mouse on this file:
+Then "Create shortcut":
 
-![img.png](images/pinjartotaskbar/Step2a.png)
+![img.png](images/pinjartotaskbar/Step1b.png)
 
-Select “Show more options”:
+Consider to remove the " - Shortcut" suffix, to just keep the original name, i.e.: "ScriptControlPanel.exe"
 
-![img.png](images/pinjartotaskbar/Step2b.png)
+## Step 2 – Pin to the Windows start menu
+Press the right mouse button to the newly created shortcut, and press "Show more options" (same as previously),
+and then "Pin to Start":
 
-And then “Create shortcut”.
+![img.png](images/pinjartotaskbar/Step2.png)
 
-## Step 3 – Change shortcut type to Application
-Press the right mouse button to the newly created shortcut:
+Your shortcut is now pinned to the Windows start menu.
 
-![img.png](images/pinjartotaskbar/Step3a.png)
+## Step 3 – Pin to taskbar
+Press the right mouse button to the newly created shortcut, and press "Show more options" (same as previously),
+and then "Pin to taskbar":
 
-Choose “Properties”.
+![img.png](images/pinjartotaskbar/Step3.png)
 
-![img.png](images/pinjartotaskbar/Step3b.png)
-
-To the target input add prefix “javaw.exe -jar”. Your input should look like in this way:
-
-![img.png](images/pinjartotaskbar/Step3c.png)
-
-Press the “OK” button.
-
-## Step 4 – Pin application
-Press right mouse button on the shortcut and choose “Show more options”:
-
-![img.png](images/pinjartotaskbar/Step4a.png)
-
-Then choose option which you would like to use “Pin to taskbar” or “Pin to Start“:
-
-![img.png](images/pinjartotaskbar/Step4b.png)
+Your shortcut is now pinned to the Windows taskbar.
 
 ## Done!
-Now your executable JAR is pinned to task bar / start. :)
+Now your executable JAR is pinned to start menu and taskbar. :)
